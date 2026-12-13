@@ -3,7 +3,7 @@
 #   dev  - hot reload, dev tools, source bind-mounted by docker-compose.yml
 #   prod - slim runtime: no dev tools, non-root, read-only friendly, healthcheck
 
-FROM ghcr.io/astral-sh/uv:0.13.13 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.15 AS uv
 
 # ---------------------------------------------------------------- base
 FROM python:3.14.10-slim AS base
