@@ -6,7 +6,7 @@
 FROM ghcr.io/astral-sh/uv:0.13.13 AS uv
 
 # ---------------------------------------------------------------- base
-FROM python:3.14.10-slim AS base
+FROM python:3.14.11-slim AS base
 # UV_PYTHON_DOWNLOADS=never: uv must use the image's Python; if the image's Python does
 # not match requires-python, the build fails loudly instead of downloading another one.
 ENV PYTHONDONTWRITEBYTECODE=1 \
